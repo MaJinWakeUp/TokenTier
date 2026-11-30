@@ -258,6 +258,26 @@ date. Only one write runs at a time. If an updater is force-terminated and
 leaves `data/api-models.json.lock`, confirm no update is still running, delete
 that stale lock file, and retry.
 
+## Catalog changes, November 30 2026
+
+Added three active StepFun API offerings from [the official pricing table](https://platform.stepfun.ai/docs/en/guides/pricing/details) and [model overview](https://platform.stepfun.ai/docs/en/guides/models/overview):
+
+| Model | Input / cached / output per 1M | Context |
+| --- | --- | --- |
+| Step 3.7 Flash | $0.20 / $0.04 / $1.15 | 256K |
+| Step 3.5 Flash | $0.10 / $0.02 / $0.30 | 256K |
+| Step 3.5 Flash 2603 | $0.10 / $0.02 / $0.30 | 256K |
+
+All three remain unscored on Intelligence Index v5.0.2. Their linked individual model cards return 404, so no maximum output is inferred. The provider still offers them; Artificial Analysis's older-model labels are not an upstream retirement notice.
+
+Added **Step Flash Pro ($29/month, 8,000M Credits)** and **Step Flash Max ($59/month, 20,000M Credits)** with all four supported text models, including Step 5 Preview. [The November 24 tier notice](https://platform.stepfun.ai/docs/en/announcements/step-plan-tier-adjustment) distinguishes current Max from the earlier 40,000M version. [The plan overview](https://platform.stepfun.ai/docs/en/step-plan/overview) gives only an approximate $1 ≈ 7M Credits conversion; without a verified per-model token deduction formula, capacity stays unknown. Credits reset monthly, do not roll over, and apply to the separate Step Plan endpoint. Flash Plus at $9.99 remains below the $10 floor. The earlier Max price is not restated, so no historical tier is invented. Multi-seat Go Teams is outside the existing individual-workload comparison.
+
+[OpenCode's current Go API](https://opencode.ai/inference/go/v1/models) drops Kimi K2.7 Code. It leaves Go and Go Plus and their allowance maps, while remaining in Zen and Kimi's own plans. No upstream retirement is claimed. Every other stored Go cap is unchanged. The Go API now prints Argon's standard $4 / $0.20 / $20 rates without a dated discount; its former promotional note is removed. Google's own introduction and Zen's dated discount still run through November 30.
+
+Corrected Step 5 Preview's benchmark source to [its dedicated page](https://artificialanalysis.ai/models/step-5-preview), retaining **29**. The former `/models/step-5` URL now describes a distinct November 30 release at 40. StepFun's current pricing, overview and lifecycle pages still describe Preview and do not verify a separate final API offering, so Step 5 is deferred rather than borrowing Preview's access or prices.
+
+The catalog now contains **51 models, 37 scored, and 44 plans**. All seven scenario profiles and bars, existing API tiers, Go working models and preset API winners stay fixed. Flash Pro enters C on daily use/easy coding and A on medium coding/writing; Max is over the $30 cap on daily use/easy coding and C on medium coding/writing. Both miss the 32 bar on hard coding, research and innovation, and neither proves monthly capacity. The larger plan curve moves Google AI Pro and Meta One Premium B→A on daily use/easy coding and A→S on medium coding/writing; Muse Code Power moves C→B on medium coding/writing. Other existing plan tiers stay fixed. Twenty-two unresolved freshness records retain their original dates; the strict 30-day audit remains failing for the previously documented evidence gaps.
+
 ## Catalog changes, November 26 2026
 
 Added **[Kimi K3.1 Pro Highspeed](https://www.kimi.ai/resources/kimi-k3-1-pro-pricing)** at $4 input / $0.20 cached input / $20 output per 1M tokens, with a 1,048,576-token window. Its cache-hit rate equals standard K3.1 Pro's; regular input and output cost twice as much. It remains unscored rather than borrowing the standard model's benchmark. Pro, Max and Ultra memberships, plus the corresponding legacy coding tiers, gain the verified Highspeed roster entry. Their limits and prices do not change. [The official Kimi Code membership guide](https://www.kimi.com/code/docs/en/kimi-code/membership.html) supplies the legacy access and context mapping.
