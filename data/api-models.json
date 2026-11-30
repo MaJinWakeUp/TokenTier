@@ -567,7 +567,7 @@
       "contextTokens": 1000000,
       "source": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
       "verifiedAt": "2026-11-23",
-      "note": "StepFun's flagship agentic model, released 18 September 2026. Sparse mixture-of-experts with text, image and video input. Re-read October 19, 2026 from the pricing page: $1 input, $0.10 cache hit, and $2.70 output per million tokens. Maximum output is 64K tokens, and output tokens include the reasoning trace. The cache-miss input price covers writing new content to the cache. The benchmark source is the separate Preview page (29 on Intelligence Index v5.0.2), not /models/step-5, which now describes the distinct November 30 Step 5 release (40). StepFun still lists step-5-preview in its pricing and model documentation; no replacement or retirement is asserted.",
+      "note": "StepFun's flagship agentic model, released 18 September 2026. Sparse mixture-of-experts with text, image and video input. Re-read October 19, 2026 from the pricing page: $1 input, $0.10 cache hit, and $2.70 output per million tokens. Maximum output is 64K tokens, and output tokens include the reasoning trace. The cache-miss input price covers writing new content to the cache. StepFun lists Preview alongside Step 5 as a separate API offering. The Preview benchmark remains 29 on Intelligence Index v5.0.2.",
       "capability": {
         "metrics": {
           "intelligence": 29
@@ -1201,6 +1201,28 @@
       "verifiedAt": "2026-11-30",
       "note": "API ID step-3-5-flash-2603 remains listed in StepFun pricing and the current Step Plan roster. The official model overview publishes a 256K context window (https://platform.stepfun.ai/docs/en/guides/models/overview). The linked individual model card returns 404, so no maximum output is inferred. No Intelligence Index v5.0.2 score has been verified for this offering; Artificial Analysis marking an older model deprecated is not treated as a provider retirement.",
       "capability": null
+    },
+    {
+      "id": "step-5",
+      "provider": "StepFun",
+      "name": "Step 5",
+      "input": 1,
+      "cached": 0.1,
+      "output": 2.7,
+      "context": "1M",
+      "contextTokens": 1000000,
+      "source": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+      "verifiedAt": "2026-11-30",
+      "note": "Released November 30, 2026 as API model step-5. The official model card documents text, image and video input, text output, a 1M context window and 64K maximum output (https://platform.stepfun.ai/docs/en/guides/models/step-5.md). Cache-miss pricing includes cache writes. Output billing covers reasoning and the final answer.",
+      "capability": {
+        "metrics": {
+          "intelligence": 40
+        },
+        "indexVersion": "5.0.2",
+        "source": "https://artificialanalysis.ai/models/step-5",
+        "verifiedAt": "2026-11-30"
+      },
+      "maxOutputTokens": 64000
     }
   ]
 }
