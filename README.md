@@ -258,6 +258,22 @@ date. Only one write runs at a time. If an updater is force-terminated and
 leaves `data/api-models.json.lock`, confirm no update is still running, delete
 that stale lock file, and retry.
 
+## Catalog changes, December 3 2026
+
+Added **GLM-5.4** at $1.40 input / $0.26 cached / $4.40 output per 1M tokens and **GLM-5.3-FlashX-Legal** at $0.37 / $0.075 / $1.25. Both have 1M context, 128K maximum output, and no verified Intelligence Index v5.0.2 score. [Z.ai pricing](https://docs.z.ai/guides/overview/pricing), [GLM-5.4 limits](https://docs.z.ai/guides/llm/glm-5.4), [FlashX-Legal limits](https://docs.z.ai/guides/vlm/glm-5.3-flash).
+
+GLM-5.4 joins all three GLM Coding tiers at 4.6 / 1.1 / 16 credit multipliers. Weekly and five-hour pools stay the same. The temporary GLM-5.3-Flash discount through December 24 is noted alongside the standard estimate. FlashX-Legal is absent from the published Coding Plan roster. [Z.ai Coding Plan](https://docs.z.ai/devpack/overview).
+
+OpenCode Go and Go Plus add GLM-5.4 at $15 and $60 monthly model caps. Argon's caps fall from $30/$120 to $15/$60. Zen drops Kimi K2.7 Code. Kimi still serves eligible existing API users, and Grok Build still lists the model. [Go roster](https://opencode.ai/inference/go/v1/models), [Zen roster](https://opencode.ai/inference/v1/models), [Kimi model list](https://platform.kimi.ai/docs/models), [Grok Build roster](https://docs.grok.com/build/agents-window/models-and-pricing).
+
+GPT-5.6 Sol's November promotion ended. The direct API is $5 / $0.50 / $30 per 1M tokens, or $10 / $1 / $45 for prompts above 272K. Its inclusive 922,000-token input ceiling stays fixed. Zen separately lists the previous rates. [OpenAI pricing](https://developers.openai.com/api/docs/pricing), [model limits](https://developers.openai.com/api/docs/models/gpt-5.6-sol), [Zen rates](https://opencode.ai/inference/v1/models).
+
+Google's Argon and Carbon introductory prices ended December 1. Their standard rates are already the catalog rates. Argon is deprecated and will route to Carbon on December 15, so the catalog keeps Argon while it is still served and records the transfer date. Mistral deprecated Codestral on November 30 and schedules retirement for December 31 with no named alternative. Its last published rates remain visible with the lifecycle notice. [Google changelog](https://aistudio.google.com/docs/changelog), [Google deprecations](https://aistudio.google.com/docs/deprecations#gemini-4-models), [Mistral lifecycle](https://docs.mistral.ai/models).
+
+Grok Build's current and legacy plan pages replace the redirected Cursor documentation links. Legacy prices and the two-pool structure are confirmed, while exact historical allowance amounts retain their earlier verification dates. Mistral Large 4 pricing was reverified. [Grok Build plans](https://docs.grok.com/build/agents-window/models-and-pricing), [legacy plans](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans), [Mistral pricing](https://docs.mistral.ai/inference/pricing).
+
+The catalog contains **54 models, 38 scored, and 44 plans**. Existing API tiers, working models, plan placements and preset API winners stay fixed across all seven scenarios. The strict 30-day check still flags 24 records, including older plan terms and Mistral Large 3's historical price. Current sources do not restate those values.
+
 ## Catalog changes, November 30 2026
 
 Added four active StepFun API offerings from [the official pricing table](https://platform.stepfun.ai/docs/en/guides/pricing/details) and [model overview](https://platform.stepfun.ai/docs/en/guides/models/overview):

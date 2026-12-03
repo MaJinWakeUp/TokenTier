@@ -299,7 +299,11 @@ test("the catalog stays in validated data files", async () => {
   for (const id of ["gpt-6-astra", "gpt-6-1-sol", "gpt-6-sol", "gpt-6-luna", "gpt-5-6-sol", "claude-opus-5", "claude-opus-5-5", "glm-5-3"]) {
     assert.ok(rosterIds.has(id), `${id} is offered by at least one plan`);
   }
-  assert.deepEqual(planById.get("glm-coding-lite").modelIds, ["glm-5-3", "glm-5-3-flash"]);
+  for (const tier of ["lite", "pro", "max"]) {
+    const plan = planById.get(`glm-coding-${tier}`);
+    assert.deepEqual(plan.modelIds, ["glm-5-3", "glm-5-3-flash", "glm-5-4"]);
+    assert.deepEqual(plan.creditMultipliers["glm-5-4"], [4.6, 1.1, 16]);
+  }
   assert.deepEqual(planById.get("glm-coding-lite").creditMultipliers["glm-5-3"], [6.9, 1.7, 24]);
   assert.deepEqual(planById.get("glm-coding-lite").creditMultipliers["glm-5-3-flash"], [2.3, 0.56, 8]);
   assert.equal(planById.get("opencode-go").includedApiValue, 60);
