@@ -1051,14 +1051,12 @@ test("legacy models stay listed and leave new-buyer recommend", () => {
   assert.throws(() => validateDataset(pointedAtLegacy), /must point at a current model/);
 });
 
-test("GPT-5.6 Sol promotional pricing runs until November 30, 2026", () => {
+test("GPT-5.6 Sol applies standard prices and the 272K long-context boundary", () => {
   const sol = dataset.models.find((model) => model.id === "gpt-5-6-sol");
-  assert.equal(sol.input, 4);
-  assert.equal(sol.cached, 0.4);
-  assert.equal(sol.output, 20);
-  assert.ok(sol.verifiedAt >= "2026-11-05", "Sol’s rate must retain or advance its verification date");
-  assert.match(sol.note, /until November 30, 2026/);
-  assert.doesNotMatch(sol.note, /November 21/);
+  assert.deepEqual([sol.input, sol.cached, sol.output], [5, 0.5, 30]);
+  const settings = { input: 272_000, output: 1_000, cacheRatio: 0.5 };
+  assert.ok(Math.abs(callCost(sol, settings) - 0.778) < 1e-9);
+  assert.ok(Math.abs(callCost(sol, { ...settings, input: 272_001 }) - 1.5410055) < 1e-9);
   assert.ok(dataset.updatedAt >= sol.verifiedAt, "Catalog date must cover Sol’s verification");
 });
 

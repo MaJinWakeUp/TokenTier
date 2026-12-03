@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "currency": "USD",
   "plans": [
     {
@@ -503,14 +503,14 @@
       "name": "X Subscription Premium",
       "kind": "Subscription",
       "monthly": 30,
-      "source": "https://cursor.com/docs/models-and-pricing",
-      "note": "The X Subscription launched October 12, 2026 (Cursor + SpaceXSI / Grok + X). Premium is 4× the Plus weekly Cursor-models pool. Included models in the pool are Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5 (Composer is Cursor-only and is not a separate API catalog row). Third-party models are not included; on Premium and above they bill at API list price from prepaid credit. Grok API access is available but billed separately and does not draw from the pool. Annual billing is $300/yr. Plus at $8/mo is under the catalog's $10 subscription floor and is omitted. Sources: https://x.ai/news/x-subscription, https://x.ai/pricing, https://cursor.com/pricing, https://cursor.com/docs/models-and-pricing, https://cursor.com/help/the-x-subscription/overview.",
-      "quota": "4× Plus weekly shared Cursor-models usage pool (Grok 4.7 / 4.6 / 4.5 and Composer 2.5)",
+      "source": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "note": "The X Subscription launched October 12, 2026 (Cursor + SpaceXSI / Grok + X). Premium is 4× the Plus weekly pool for first-party models. Included models in the pool are Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5 (Composer is Grok Build-only and is not a separate API catalog row). Third-party models are not included; on Premium and above they bill at API list price from prepaid credit. Grok API access is available but billed separately and does not draw from the pool. Annual billing is $300/yr. Plus at $8/mo is under the catalog's $10 subscription floor and is omitted. Sources: https://x.ai/news/x-subscription, https://x.ai/pricing, https://cursor.com/pricing, https://docs.grok.com/build/agents-window/models-and-pricing, https://cursor.com/help/the-x-subscription/overview.",
+      "quota": "4× Plus weekly shared first-party models usage pool (Grok 4.7 / 4.6 / 4.5 and Composer 2.5)",
       "evidence": "Official relative limit",
       "confidence": "High",
       "apiIncluded": "No",
       "cacheRatio": 0.4,
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "grok-4-7",
         "grok-4-6",
@@ -522,9 +522,9 @@
       ],
       "quotaDetail": {
         "kind": "relative-limit",
-        "description": "4× Plus weekly shared Cursor-models usage pool across Cursor, Grok apps, and Grok Bot",
-        "source": "https://cursor.com/docs/models-and-pricing",
-        "verifiedAt": "2026-11-23"
+        "description": "4× Plus weekly shared first-party models usage pool across Grok Build, Grok apps, and Grok Bot",
+        "source": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "verifiedAt": "2026-12-03"
       }
     },
     {
@@ -533,14 +533,14 @@
       "name": "X Subscription Super",
       "kind": "Subscription",
       "monthly": 100,
-      "source": "https://cursor.com/docs/models-and-pricing",
-      "note": "The X Subscription launched October 12, 2026 (Cursor + SpaceXSI / Grok + X). Super is 15× the Plus weekly Cursor-models pool, with priority model access at peak times. Included models in the pool are Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5 (Composer is Cursor-only and is not a separate API catalog row). Third-party models are not included; they bill at API list price from prepaid credit. Grok API access is billed separately and does not draw from the pool. Annual billing is $1,000/yr. Sources: https://x.ai/news/x-subscription, https://x.ai/pricing, https://cursor.com/pricing, https://cursor.com/docs/models-and-pricing, https://cursor.com/help/the-x-subscription/overview.",
-      "quota": "15× Plus weekly shared Cursor-models usage pool with priority access at peak times",
+      "source": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "note": "The X Subscription launched October 12, 2026 (Cursor + SpaceXSI / Grok + X). Super is 15× the Plus weekly pool for first-party models, with priority model access at peak times. Included models in the pool are Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5 (Composer is Grok Build-only and is not a separate API catalog row). Third-party models are not included; they bill at API list price from prepaid credit. Grok API access is billed separately and does not draw from the pool. Annual billing is $1,000/yr. Sources: https://x.ai/news/x-subscription, https://x.ai/pricing, https://cursor.com/pricing, https://docs.grok.com/build/agents-window/models-and-pricing, https://cursor.com/help/the-x-subscription/overview.",
+      "quota": "15× Plus weekly shared first-party models usage pool with priority access at peak times",
       "evidence": "Official relative limit",
       "confidence": "High",
       "apiIncluded": "No",
       "cacheRatio": 0.4,
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "grok-4-7",
         "grok-4-6",
@@ -552,9 +552,9 @@
       ],
       "quotaDetail": {
         "kind": "relative-limit",
-        "description": "15× Plus weekly shared Cursor-models usage pool across Cursor, Grok apps, and Grok Bot, with priority access at peak times",
-        "source": "https://cursor.com/docs/models-and-pricing",
-        "verifiedAt": "2026-11-23"
+        "description": "15× Plus weekly shared first-party models usage pool across Grok Build, Grok apps, and Grok Bot, with priority access at peak times",
+        "source": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "verifiedAt": "2026-12-03"
       }
     },
     {
@@ -563,14 +563,14 @@
       "name": "X Subscription Ultra",
       "kind": "Subscription",
       "monthly": 200,
-      "source": "https://cursor.com/docs/models-and-pricing",
-      "note": "The X Subscription launched October 12, 2026 (Cursor + SpaceXSI / Grok + X). Ultra is 50× the Plus weekly Cursor-models pool, with earliest access to new products and models. Included models in the pool are Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5 (Composer is Cursor-only and is not a separate API catalog row). Third-party models are not included; they bill at API list price from prepaid credit. Grok API access is billed separately and does not draw from the pool. Annual billing is $2,000/yr. Sources: https://x.ai/news/x-subscription, https://x.ai/pricing, https://cursor.com/pricing, https://cursor.com/docs/models-and-pricing, https://cursor.com/help/the-x-subscription/overview.",
-      "quota": "50× Plus weekly shared Cursor-models usage pool with earliest access",
+      "source": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "note": "The X Subscription launched October 12, 2026 (Cursor + SpaceXSI / Grok + X). Ultra is 50× the Plus weekly pool for first-party models, with earliest access to new products and models. Included models in the pool are Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5 (Composer is Grok Build-only and is not a separate API catalog row). Third-party models are not included; they bill at API list price from prepaid credit. Grok API access is billed separately and does not draw from the pool. Annual billing is $2,000/yr. Sources: https://x.ai/news/x-subscription, https://x.ai/pricing, https://cursor.com/pricing, https://docs.grok.com/build/agents-window/models-and-pricing, https://cursor.com/help/the-x-subscription/overview.",
+      "quota": "50× Plus weekly shared first-party models usage pool with earliest access",
       "evidence": "Official relative limit",
       "confidence": "High",
       "apiIncluded": "No",
       "cacheRatio": 0.45,
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "grok-4-7",
         "grok-4-6",
@@ -582,9 +582,9 @@
       ],
       "quotaDetail": {
         "kind": "relative-limit",
-        "description": "50× Plus weekly shared Cursor-models usage pool across Cursor, Grok apps, and Grok Bot, with earliest access to new products and models",
-        "source": "https://cursor.com/docs/models-and-pricing",
-        "verifiedAt": "2026-11-23"
+        "description": "50× Plus weekly shared first-party models usage pool across Grok Build, Grok apps, and Grok Bot, with earliest access to new products and models",
+        "source": "https://docs.grok.com/build/agents-window/models-and-pricing",
+        "verifiedAt": "2026-12-03"
       }
     },
     {
@@ -593,15 +593,15 @@
       "name": "Cursor Pro",
       "kind": "Subscription",
       "monthly": 20,
-      "source": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "note": "Legacy plan for existing subscribers only; not offered to new customers. Comparable X Subscription plan: Premium ($30) (https://cursor.com/help/account-and-billing/pricing, https://x.ai/news/x-subscription, https://docs.x.ai/x-subscription/pricing). Existing Cursor Pro subscribers keep this plan until they switch or cancel (https://cursor.com/docs/account/pricing/legacy-cursor-plans, https://cursor.com/help/the-x-subscription/overview). Includes a $20 Other Models editor pool plus separate generous usage for Cursor models. This is not general API credit. Muse Wonder draws from the Other Models pool at API list price (https://cursor.com/docs/models/muse-wonder). The X Subscription does not include third-party models; Premium and above bill them from prepaid credit (https://cursor.com/docs/models-and-pricing, https://cursor.com/docs/account/pricing/legacy-cursor-plans).",
+      "source": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "note": "Legacy plan for existing subscribers only; not offered to new customers. Comparable X Subscription plan: Premium ($30) (https://cursor.com/help/account-and-billing/pricing, https://x.ai/news/x-subscription, https://docs.x.ai/x-subscription/pricing). Existing Cursor Pro subscribers keep this plan until they switch or cancel (https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans, https://cursor.com/help/the-x-subscription/overview). The current legacy Grok Build docs confirm separate monthly pools for first-party and third-party models but do not restate the historical $20 Other Models allowance. This is not general API credit. Muse Wonder draws from the Other Models pool at API list price (https://cursor.com/docs/models/muse-wonder). The X Subscription does not include third-party models; Premium and above bill them from prepaid credit (https://docs.grok.com/build/agents-window/models-and-pricing, https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans).",
       "quota": "$20 Other Models usage plus Cursor Models pool",
       "evidence": "Official credit",
       "confidence": "High",
       "apiIncluded": "Editor pool",
       "includedApiValue": 20,
       "cacheRatio": 0.4,
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "grok-4-7",
         "grok-4-6",
@@ -642,15 +642,15 @@
       "name": "Cursor Pro Plus",
       "kind": "Subscription",
       "monthly": 60,
-      "source": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "note": "Legacy plan for existing subscribers only; not offered to new customers. Comparable X Subscription plan: Super ($100) (https://cursor.com/help/account-and-billing/pricing, https://x.ai/news/x-subscription, https://docs.x.ai/x-subscription/pricing). Existing Cursor Pro+ subscribers keep this plan until they switch or cancel (https://cursor.com/docs/account/pricing/legacy-cursor-plans, https://cursor.com/help/the-x-subscription/overview). Includes a $70 Other Models editor pool plus separate generous usage for Cursor models. This is not general API credit. Muse Wonder draws from the Other Models pool at API list price (https://cursor.com/docs/models/muse-wonder). The X Subscription does not include third-party models; Premium and above bill them from prepaid credit (https://cursor.com/docs/models-and-pricing, https://cursor.com/docs/account/pricing/legacy-cursor-plans).",
+      "source": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "note": "Legacy plan for existing subscribers only; not offered to new customers. Comparable X Subscription plan: Super ($100) (https://cursor.com/help/account-and-billing/pricing, https://x.ai/news/x-subscription, https://docs.x.ai/x-subscription/pricing). Existing Cursor Pro+ subscribers keep this plan until they switch or cancel (https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans, https://cursor.com/help/the-x-subscription/overview). The current legacy Grok Build docs confirm separate monthly pools for first-party and third-party models but do not restate the historical $70 Other Models allowance. This is not general API credit. Muse Wonder draws from the Other Models pool at API list price (https://cursor.com/docs/models/muse-wonder). The X Subscription does not include third-party models; Premium and above bill them from prepaid credit (https://docs.grok.com/build/agents-window/models-and-pricing, https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans).",
       "quota": "$70 Other Models usage plus Cursor Models pool",
       "evidence": "Official credit",
       "confidence": "High",
       "apiIncluded": "Editor pool",
       "includedApiValue": 70,
       "cacheRatio": 0.4,
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "grok-4-7",
         "grok-4-6",
@@ -691,15 +691,15 @@
       "name": "Cursor Ultra",
       "kind": "Subscription",
       "monthly": 200,
-      "source": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
-      "note": "Legacy plan for existing subscribers only; not offered to new customers. Comparable X Subscription plan: Ultra ($200) (https://cursor.com/help/account-and-billing/pricing, https://x.ai/news/x-subscription, https://docs.x.ai/x-subscription/pricing). Existing Cursor Ultra subscribers keep this plan until they switch or cancel (https://cursor.com/docs/account/pricing/legacy-cursor-plans, https://cursor.com/help/the-x-subscription/overview). Includes a $400 Other Models editor pool plus separate generous usage for Cursor models. This is not general API credit. Muse Wonder draws from the Other Models pool at API list price (https://cursor.com/docs/models/muse-wonder). The X Subscription does not include third-party models; Premium and above bill them from prepaid credit (https://cursor.com/docs/models-and-pricing, https://cursor.com/docs/account/pricing/legacy-cursor-plans).",
+      "source": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "note": "Legacy plan for existing subscribers only; not offered to new customers. Comparable X Subscription plan: Ultra ($200) (https://cursor.com/help/account-and-billing/pricing, https://x.ai/news/x-subscription, https://docs.x.ai/x-subscription/pricing). Existing Cursor Ultra subscribers keep this plan until they switch or cancel (https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans, https://cursor.com/help/the-x-subscription/overview). The current legacy Grok Build docs confirm separate monthly pools for first-party and third-party models but do not restate the historical $400 Other Models allowance. This is not general API credit. Muse Wonder draws from the Other Models pool at API list price (https://cursor.com/docs/models/muse-wonder). The X Subscription does not include third-party models; Premium and above bill them from prepaid credit (https://docs.grok.com/build/agents-window/models-and-pricing, https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans).",
       "quota": "$400 Other Models usage plus Cursor Models pool",
       "evidence": "Official credit",
       "confidence": "High",
       "apiIncluded": "Editor pool",
       "includedApiValue": 400,
       "cacheRatio": 0.45,
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "grok-4-7",
         "grok-4-6",
@@ -741,13 +741,13 @@
       "kind": "Subscription",
       "monthly": 10,
       "source": "https://opencode.ai/docs/console/go/",
-      "note": "Usage is capped in dollars per model, not credits, and metered at the same per-token rates published for each model. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: DeepSeek V4.1 Flash is $100, GLM-5.3-Flash is $60, Gemini 4 Argon is $30, MiniMax M3.1 Flash is $20, GLM-5.3 is $200, and Grok 4.7, GPT-5.6 Luna, Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, GPT-6 Luna, Claude Haiku 5.5, and Step 5 are $15. Grok 4.6 is no longer on the Go model list. The $60 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-11-30. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and the stored cap is the printed $30. MiniMax M3.1 Flash is the paid model at $20; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $60. Step 5's table shows the standard $15. API usage beyond the cap is not included. MiniMax M3 has a $60 monthly cap across both context bands. Qwen4-Max has a $15 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $200 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. It remains available on the separate Zen roster and through Kimi; no upstream model retirement is asserted. The Go API lists Step 5 in place of Step 5 Preview.",
+      "note": "Usage is capped in dollars per model, not credits, and metered at the same per-token rates published for each model. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: DeepSeek V4.1 Flash is $100, GLM-5.3-Flash is $60, MiniMax M3.1 Flash is $20, GLM-5.3 is $200, and Grok 4.7, GPT-5.6 Luna, Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, GPT-6 Luna, Claude Haiku 5.5, and Step 5 are $15. Grok 4.6 is no longer on the Go model list. The $60 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-12-03. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and its monthly cap is now $15. MiniMax M3.1 Flash is the paid model at $20; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $60. Step 5's table shows the standard $15. API usage beyond the cap is not included. MiniMax M3 has a $60 monthly cap across both context bands. Qwen4-Max has a $15 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $200 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. The Go API lists Step 5 in place of Step 5 Preview. GLM-5.4 has a $15 monthly cap.",
       "quota": "Per-model monthly caps; 5-hour is 20% and weekly is 50% of the selected model's cap",
       "evidence": "Official quota",
       "confidence": "High",
       "apiIncluded": "Yes",
       "cacheRatio": 0.2,
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-03",
       "includedApiValue": 60,
       "modelIds": [
         "grok-4-7",
@@ -765,7 +765,8 @@
         "gemini-4-argon",
         "minimax-m3-1-flash",
         "minimax-m3",
-        "qwen-4-max"
+        "qwen-4-max",
+        "glm-5-4"
       ],
       "access": [
         "coding-client",
@@ -776,7 +777,7 @@
         "amount": 60,
         "resetWindow": "monthly",
         "source": "https://opencode.ai/docs/console/go/",
-        "verifiedAt": "2026-11-30"
+        "verifiedAt": "2026-12-03"
       },
       "modelAllowances": {
         "grok-4-7": 15,
@@ -791,10 +792,11 @@
         "gpt-6-luna": 15,
         "claude-haiku-5-5": 15,
         "step-5": 15,
-        "gemini-4-argon": 30,
+        "gemini-4-argon": 15,
         "minimax-m3-1-flash": 20,
         "minimax-m3": 60,
-        "qwen-4-max": 15
+        "qwen-4-max": 15,
+        "glm-5-4": 15
       },
       "conditionalLimits": [
         {
@@ -818,13 +820,13 @@
       "kind": "Subscription",
       "monthly": 40,
       "source": "https://opencode.ai/docs/console/go/",
-      "note": "Same models and per-token prices as OpenCode Go, with higher per-model monthly caps. The Go marketing page does not print a launch date; Go Plus was added to the former docs on September 28, 2026. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: GLM-5.3-Flash is $180, DeepSeek V4.1 Flash is $200, GLM-5.3 is $400, Gemini 4 Argon is $120, MiniMax M3.1 Flash is $80, and Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, Grok 4.7, GPT-6 Luna, GPT-5.6 Luna, Claude Haiku 5.5, and Step 5 are $60. Grok 4.6 is no longer on the Go Plus model list. The $180 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-11-30. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and the stored cap is the printed $120. MiniMax M3.1 Flash is the paid model at $80; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $120. Step 5's table shows the standard $60. MiniMax M3 has a $180 monthly cap across both context bands. Qwen4-Max has a $60 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $400 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. It remains available on the separate Zen roster and through Kimi; no upstream model retirement is asserted. The Go API lists Step 5 in place of Step 5 Preview.",
+      "note": "Same models and per-token prices as OpenCode Go, with higher per-model monthly caps. The Go marketing page does not print a launch date; Go Plus was added to the former docs on September 28, 2026. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: GLM-5.3-Flash is $180, DeepSeek V4.1 Flash is $200, GLM-5.3 is $400, MiniMax M3.1 Flash is $80, and Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, Grok 4.7, GPT-6 Luna, GPT-5.6 Luna, Claude Haiku 5.5, and Step 5 are $60. Grok 4.6 is no longer on the Go Plus model list. The $180 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-12-03. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and its monthly cap is now $60. MiniMax M3.1 Flash is the paid model at $80; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $120. Step 5's table shows the standard $60. MiniMax M3 has a $180 monthly cap across both context bands. Qwen4-Max has a $60 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $400 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. The Go API lists Step 5 in place of Step 5 Preview. GLM-5.4 has a $60 monthly cap.",
       "quota": "Per-model monthly caps; 5-hour is 20% and weekly is 50% of the selected model's cap",
       "evidence": "Official quota",
       "confidence": "High",
       "apiIncluded": "Yes",
       "cacheRatio": 0.2,
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-03",
       "includedApiValue": 180,
       "modelIds": [
         "grok-4-7",
@@ -842,7 +844,8 @@
         "gemini-4-argon",
         "minimax-m3-1-flash",
         "minimax-m3",
-        "qwen-4-max"
+        "qwen-4-max",
+        "glm-5-4"
       ],
       "access": [
         "coding-client",
@@ -853,7 +856,7 @@
         "amount": 180,
         "resetWindow": "monthly",
         "source": "https://opencode.ai/docs/console/go/",
-        "verifiedAt": "2026-11-30"
+        "verifiedAt": "2026-12-03"
       },
       "modelAllowances": {
         "grok-4-7": 60,
@@ -868,10 +871,11 @@
         "gpt-6-luna": 60,
         "claude-haiku-5-5": 60,
         "step-5": 60,
-        "gemini-4-argon": 120,
+        "gemini-4-argon": 60,
         "minimax-m3-1-flash": 80,
         "minimax-m3": 180,
-        "qwen-4-max": 60
+        "qwen-4-max": 60,
+        "glm-5-4": 60
       },
       "conditionalLimits": [
         {
@@ -895,12 +899,12 @@
       "kind": "Pay as you go",
       "monthly": null,
       "source": "https://opencode.ai/docs/zen/",
-      "note": "Pay-as-you-go proxy routing to multiple foundation models with unified billing. The current Console model list includes Claude Fable 5.2, Gemini 4 Carbon, and Muse Ember (https://opencode.ai/docs/console/models). The Console model list also includes Gemini 4 Hydrogen (https://opencode.ai/docs/console/models). The public Console model API lists GPT-6.2 Astra, GPT-6.2 Sol, and Gemini 4 Neon (https://opencode.ai/inference/v1/models). Grok Build 0.1 is excluded from the verified current roster after the upstream API retirement on November 19, 2026 (https://docs.x.ai/developers/release-notes). The public OpenCode model API still lists that ID, so downstream availability remains unconfirmed.",
+      "note": "Pay-as-you-go proxy routing to multiple foundation models with unified billing. The current Console model list includes Claude Fable 5.2, Gemini 4 Carbon, and Muse Ember (https://opencode.ai/docs/console/models). The Console model list also includes Gemini 4 Hydrogen (https://opencode.ai/docs/console/models). The public Console model API lists GPT-6.2 Astra, GPT-6.2 Sol, and Gemini 4 Neon (https://opencode.ai/inference/v1/models). Grok Build 0.1 is excluded from the verified current roster after the upstream API retirement on November 19, 2026 (https://docs.x.ai/developers/release-notes). The public OpenCode model API still lists that ID, so downstream availability remains unconfirmed. Kimi K2.7 Code is no longer listed by Zen. Zen publishes its own rates, which can differ from the direct provider’s. For example, it still lists GPT-5.6 Sol at $4 input / $0.40 cached / $20 output per 1M tokens, or $8 / $0.80 / $30 above 272K input (https://opencode.ai/inference/v1/models). The API price book shows OpenAI’s direct rates.",
       "quota": "Direct token pass-through with no monthly fee",
       "evidence": "Price break-even",
       "confidence": "Low",
       "apiIncluded": "Yes",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "modelIds": [
         "gpt-6-astra",
         "gpt-6-1-sol",
@@ -931,7 +935,6 @@
         "glm-5-3",
         "glm-5-3-flash",
         "kimi-k3",
-        "kimi-k2-7-code",
         "claude-fable-5-2",
         "gemini-4-carbon",
         "meta-muse-ember-1-0",
@@ -957,7 +960,7 @@
       "kind": "Subscription",
       "monthly": 18,
       "source": "https://docs.z.ai/devpack/overview",
-      "note": "Credits are charged as (input x 6.9 + cached input x 1.7 + output x 24) / 10,000 for GLM-5.3; GLM-5.3-Flash bills at roughly a third of that. Off-peak hours cost half, which is the upper end of the range shown. The weekly cap binds before the 5-hour one. Reference model moved from GLM-5.2 to GLM-5.3 when GLM-5.2 left the catalog. All tiers also support GLM-5.4 with published credit multipliers (4.6 input / 1.1 cached / 16 output), compared with GLM-5.3 (6.9 / 1.7 / 24). The shared credit pools are unchanged; the model costs fewer credits. GLM-5.4 is not yet an API catalog row because official API token prices and exact model limits are unpublished (https://docs.z.ai/devpack/overview, https://docs.z.ai/guides/overview/pricing).",
+      "note": "Credits are charged as (input x 6.9 + cached input x 1.7 + output x 24) / 10,000 for GLM-5.3; GLM-5.3-Flash bills at roughly a third of that. Off-peak hours cost half, which is the upper end of the range shown. The weekly cap binds before the 5-hour one. Reference model moved from GLM-5.2 to GLM-5.3 when GLM-5.2 left the catalog. All tiers also support GLM-5.4 with published credit multipliers (4.6 input / 1.1 cached / 16 output), compared with GLM-5.3 (6.9 / 1.7 / 24). The shared credit pools are unchanged; the model costs fewer credits. GLM-5.4 is available through Coding Plan and the separately billed API. Z.ai advertises half-price GLM-5.3-Flash credit consumption from November 24 to December 24. The estimate uses standard credit multipliers (https://docs.z.ai/devpack/overview).",
       "quota": "2,000 credits per 5 hours and 10,000 per week",
       "evidence": "Official credit",
       "confidence": "High",
@@ -967,7 +970,8 @@
       "verifiedAt": "2026-11-23",
       "modelIds": [
         "glm-5-3",
-        "glm-5-3-flash"
+        "glm-5-3-flash",
+        "glm-5-4"
       ],
       "creditMultipliers": {
         "glm-5-3": [
@@ -979,6 +983,11 @@
           2.3,
           0.56,
           8
+        ],
+        "glm-5-4": [
+          4.6,
+          1.1,
+          16
         ]
       },
       "access": [
@@ -991,7 +1000,7 @@
         "resetWindow": "weekly",
         "modelMeter": "credit-multipliers",
         "source": "https://docs.z.ai/devpack/overview",
-        "verifiedAt": "2026-11-23"
+        "verifiedAt": "2026-12-03"
       },
       "conditionalLimits": [
         {
@@ -1008,7 +1017,7 @@
       "kind": "Subscription",
       "monthly": 80,
       "source": "https://z.ai/subscribe",
-      "note": "Credits are charged as (input x 6.9 + cached input x 1.7 + output x 24) / 10,000 for GLM-5.3. Off-peak hours cost half, which is the upper end of the range shown. Reference model moved from GLM-5.2 to GLM-5.3 when GLM-5.2 left the catalog. All tiers also support GLM-5.4 with published credit multipliers (4.6 input / 1.1 cached / 16 output), compared with GLM-5.3 (6.9 / 1.7 / 24). The shared credit pools are unchanged; the model costs fewer credits. GLM-5.4 is not yet an API catalog row because official API token prices and exact model limits are unpublished (https://docs.z.ai/devpack/overview, https://docs.z.ai/guides/overview/pricing). Plan price retains its earlier verification date; the public subscription page did not expose the current dollar amount in this pass.",
+      "note": "Credits are charged as (input x 6.9 + cached input x 1.7 + output x 24) / 10,000 for GLM-5.3. Off-peak hours cost half, which is the upper end of the range shown. Reference model moved from GLM-5.2 to GLM-5.3 when GLM-5.2 left the catalog. All tiers also support GLM-5.4 with published credit multipliers (4.6 input / 1.1 cached / 16 output), compared with GLM-5.3 (6.9 / 1.7 / 24). The shared credit pools are unchanged; the model costs fewer credits. GLM-5.4 is available through Coding Plan and the separately billed API. Z.ai advertises half-price GLM-5.3-Flash credit consumption from November 24 to December 24. The estimate uses standard credit multipliers (https://docs.z.ai/devpack/overview). Plan price retains its earlier verification date; the public subscription page did not expose the current dollar amount in this pass.",
       "quota": "12,000 credits per 5 hours and 60,000 per week",
       "evidence": "Official credit",
       "confidence": "High",
@@ -1018,7 +1027,8 @@
       "verifiedAt": "2026-09-03",
       "modelIds": [
         "glm-5-3",
-        "glm-5-3-flash"
+        "glm-5-3-flash",
+        "glm-5-4"
       ],
       "creditMultipliers": {
         "glm-5-3": [
@@ -1030,6 +1040,11 @@
           2.3,
           0.56,
           8
+        ],
+        "glm-5-4": [
+          4.6,
+          1.1,
+          16
         ]
       },
       "access": [
@@ -1042,7 +1057,7 @@
         "resetWindow": "weekly",
         "modelMeter": "credit-multipliers",
         "source": "https://docs.z.ai/devpack/overview",
-        "verifiedAt": "2026-11-23"
+        "verifiedAt": "2026-12-03"
       },
       "conditionalLimits": [
         {
@@ -1059,7 +1074,7 @@
       "kind": "Subscription",
       "monthly": 168,
       "source": "https://z.ai/subscribe",
-      "note": "Credits are charged as (input x 6.9 + cached input x 1.7 + output x 24) / 10,000 for GLM-5.3. Off-peak hours cost half, which is the upper end of the range shown. Reference model moved from GLM-5.2 to GLM-5.3 when GLM-5.2 left the catalog. All tiers also support GLM-5.4 with published credit multipliers (4.6 input / 1.1 cached / 16 output), compared with GLM-5.3 (6.9 / 1.7 / 24). The shared credit pools are unchanged; the model costs fewer credits. GLM-5.4 is not yet an API catalog row because official API token prices and exact model limits are unpublished (https://docs.z.ai/devpack/overview, https://docs.z.ai/guides/overview/pricing). Plan price retains its earlier verification date; the public subscription page did not expose the current dollar amount in this pass.",
+      "note": "Credits are charged as (input x 6.9 + cached input x 1.7 + output x 24) / 10,000 for GLM-5.3. Off-peak hours cost half, which is the upper end of the range shown. Reference model moved from GLM-5.2 to GLM-5.3 when GLM-5.2 left the catalog. All tiers also support GLM-5.4 with published credit multipliers (4.6 input / 1.1 cached / 16 output), compared with GLM-5.3 (6.9 / 1.7 / 24). The shared credit pools are unchanged; the model costs fewer credits. GLM-5.4 is available through Coding Plan and the separately billed API. Z.ai advertises half-price GLM-5.3-Flash credit consumption from November 24 to December 24. The estimate uses standard credit multipliers (https://docs.z.ai/devpack/overview). Plan price retains its earlier verification date; the public subscription page did not expose the current dollar amount in this pass.",
       "quota": "28,000 credits per 5 hours and 140,000 per week",
       "evidence": "Official credit",
       "confidence": "High",
@@ -1069,7 +1084,8 @@
       "verifiedAt": "2026-09-03",
       "modelIds": [
         "glm-5-3",
-        "glm-5-3-flash"
+        "glm-5-3-flash",
+        "glm-5-4"
       ],
       "creditMultipliers": {
         "glm-5-3": [
@@ -1081,6 +1097,11 @@
           2.3,
           0.56,
           8
+        ],
+        "glm-5-4": [
+          4.6,
+          1.1,
+          16
         ]
       },
       "access": [
@@ -1093,7 +1114,7 @@
         "resetWindow": "weekly",
         "modelMeter": "credit-multipliers",
         "source": "https://docs.z.ai/devpack/overview",
-        "verifiedAt": "2026-11-23"
+        "verifiedAt": "2026-12-03"
       },
       "conditionalLimits": [
         {
