@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-07",
   "currency": "USD",
   "unit": "per-million-tokens",
   "capabilityIndex": {
@@ -902,7 +902,7 @@
       "context": "1M",
       "contextTokens": 1000000,
       "source": "https://platform.minimax.io/docs/pricing/overview",
-      "verifiedAt": "2026-11-09",
+      "verifiedAt": "2026-12-07",
       "note": "Standard API rates after MiniMax’s stated permanent discount. Above 512K input tokens the full request uses $0.60 input / $0.12 cached input / $2.40 output per 1M tokens.",
       "capability": {
         "metrics": {
@@ -1236,8 +1236,16 @@
       "maxOutputTokens": 128000,
       "source": "https://docs.z.ai/guides/overview/pricing",
       "verifiedAt": "2026-12-03",
-      "note": "API ID glm-5.4. Z.ai lists 1M context and 128K maximum output (https://docs.z.ai/guides/llm/glm-5.4). The listed prices are for Z.ai’s API. Cache writes are temporarily free. GLM Coding Plan bills separately in credits. No Intelligence Index v5.0.2 score has been verified.",
-      "capability": null
+      "note": "API ID glm-5.4. Z.ai lists 1M context and 128K maximum output (https://docs.z.ai/guides/llm/glm-5.4). The listed prices are for Z.ai’s API. Cache writes are temporarily free. GLM Coding Plan bills separately in credits. The max-effort configuration scores 42 on Intelligence Index v5.0.2.",
+      "capability": {
+        "metrics": {
+          "intelligence": 42
+        },
+        "indexVersion": "5.0.2",
+        "variant": "max",
+        "source": "https://artificialanalysis.ai/models/glm-5-4",
+        "verifiedAt": "2026-12-07"
+      }
     },
     {
       "id": "glm-5-3-flashx-legal",
@@ -1253,6 +1261,52 @@
       "verifiedAt": "2026-12-03",
       "note": "API ID glm-5.3-flashx-legal. This legal specialization is listed alongside the other Flash variants in the official model card, with 1M context and 128K maximum output (https://docs.z.ai/guides/vlm/glm-5.3-flash). Cache writes are temporarily free. The Coding Plan’s published roster does not include this variant. No Intelligence Index v5.0.2 score has been verified.",
       "capability": null
+    },
+    {
+      "id": "minimax-m4",
+      "provider": "MiniMax",
+      "name": "MiniMax M4",
+      "input": 0.8,
+      "cached": 0.05,
+      "output": 3.1,
+      "context": "1M",
+      "contextTokens": 1000000,
+      "source": "https://platform.minimax.io/docs/pricing/overview",
+      "verifiedAt": "2026-12-07",
+      "note": "API ID MiniMax-M4, released December 3, 2026. MiniMax documents a 1M context window and default max effort (https://platform.minimax.io/docs/guides/text-generation). Direct API prices are $0.80 input / $0.05 cached read / $3.10 output per million tokens. MiniMax does not specify the direct API maximum output in that guide. OpenCode Go separately publishes a 262,144-token output limit for its endpoint (https://opencode.ai/inference/go/v1/models).",
+      "capability": {
+        "metrics": {
+          "intelligence": 47
+        },
+        "indexVersion": "5.0.2",
+        "variant": "max",
+        "source": "https://artificialanalysis.ai/models/minimax-m4",
+        "verifiedAt": "2026-12-07"
+      }
+    },
+    {
+      "id": "qwen-4-35b-a3b",
+      "provider": "Alibaba",
+      "name": "Qwen4-35B-A3B",
+      "input": 0.06,
+      "cached": 0.003,
+      "output": 0.36,
+      "context": "1M",
+      "contextTokens": 1000000,
+      "maxOutputTokens": 256000,
+      "unsupportedBeyond": 983001,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+      "verifiedAt": "2026-12-07",
+      "note": "Alibaba Cloud Model Studio Singapore International prices in thinking mode. The model card lists 1M combined context, 983K maximum input and 256K maximum output in thinking mode. The stored ceilings conservatively interpret those rounded limits as 983,000 and 256,000. Explicit cache creation costs $0.075 per million tokens for 5 minutes or $0.12 for 1 hour. The xhigh score describes the benchmarked configuration.",
+      "capability": {
+        "metrics": {
+          "intelligence": 25
+        },
+        "indexVersion": "5.0.2",
+        "variant": "xhigh",
+        "source": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "verifiedAt": "2026-12-07"
+      }
     }
   ]
 }

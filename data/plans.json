@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-07",
   "currency": "USD",
   "plans": [
     {
@@ -741,13 +741,13 @@
       "kind": "Subscription",
       "monthly": 10,
       "source": "https://opencode.ai/docs/console/go/",
-      "note": "Usage is capped in dollars per model, not credits, and metered at the same per-token rates published for each model. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: DeepSeek V4.1 Flash is $100, GLM-5.3-Flash is $60, MiniMax M3.1 Flash is $20, GLM-5.3 is $200, and Grok 4.7, GPT-5.6 Luna, Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, GPT-6 Luna, Claude Haiku 5.5, and Step 5 are $15. Grok 4.6 is no longer on the Go model list. The $60 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-12-03. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and its monthly cap is now $15. MiniMax M3.1 Flash is the paid model at $20; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $60. Step 5's table shows the standard $15. API usage beyond the cap is not included. MiniMax M3 has a $60 monthly cap across both context bands. Qwen4-Max has a $15 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $200 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. The Go API lists Step 5 in place of Step 5 Preview. GLM-5.4 has a $15 monthly cap.",
+      "note": "Usage is capped in dollars per model, not credits, and metered at the same per-token rates published for each model. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: DeepSeek V4.1 Flash is $100, GLM-5.3-Flash is $60, MiniMax M3.1 Flash is $20, GLM-5.3 is $200, and Grok 4.7, GPT-5.6 Luna, Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, GPT-6 Luna, Claude Haiku 5.5, and Step 5 are $15. Grok 4.6 is no longer on the Go model list. The $60 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-12-07. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and its monthly cap is now $15. MiniMax M3.1 Flash is the paid model at $20; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $60. Step 5's table shows the standard $15. API usage beyond the cap is not included. MiniMax M3 has a $60 monthly cap across both context bands. Qwen4-Max has a $15 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $200 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. The Go API lists Step 5 in place of Step 5 Preview. GLM-5.4 has a $15 monthly cap. MiniMax M4 has a $15 monthly cap.",
       "quota": "Per-model monthly caps; 5-hour is 20% and weekly is 50% of the selected model's cap",
       "evidence": "Official quota",
       "confidence": "High",
       "apiIncluded": "Yes",
       "cacheRatio": 0.2,
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-07",
       "includedApiValue": 60,
       "modelIds": [
         "grok-4-7",
@@ -766,7 +766,8 @@
         "minimax-m3-1-flash",
         "minimax-m3",
         "qwen-4-max",
-        "glm-5-4"
+        "glm-5-4",
+        "minimax-m4"
       ],
       "access": [
         "coding-client",
@@ -777,7 +778,7 @@
         "amount": 60,
         "resetWindow": "monthly",
         "source": "https://opencode.ai/docs/console/go/",
-        "verifiedAt": "2026-12-03"
+        "verifiedAt": "2026-12-07"
       },
       "modelAllowances": {
         "grok-4-7": 15,
@@ -796,7 +797,8 @@
         "minimax-m3-1-flash": 20,
         "minimax-m3": 60,
         "qwen-4-max": 15,
-        "glm-5-4": 15
+        "glm-5-4": 15,
+        "minimax-m4": 15
       },
       "conditionalLimits": [
         {
@@ -820,13 +822,13 @@
       "kind": "Subscription",
       "monthly": 40,
       "source": "https://opencode.ai/docs/console/go/",
-      "note": "Same models and per-token prices as OpenCode Go, with higher per-model monthly caps. The Go marketing page does not print a launch date; Go Plus was added to the former docs on September 28, 2026. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: GLM-5.3-Flash is $180, DeepSeek V4.1 Flash is $200, GLM-5.3 is $400, MiniMax M3.1 Flash is $80, and Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, Grok 4.7, GPT-6 Luna, GPT-5.6 Luna, Claude Haiku 5.5, and Step 5 are $60. Grok 4.6 is no longer on the Go Plus model list. The $180 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-12-03. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and its monthly cap is now $60. MiniMax M3.1 Flash is the paid model at $80; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $120. Step 5's table shows the standard $60. MiniMax M3 has a $180 monthly cap across both context bands. Qwen4-Max has a $60 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $400 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. The Go API lists Step 5 in place of Step 5 Preview. GLM-5.4 has a $60 monthly cap.",
+      "note": "Same models and per-token prices as OpenCode Go, with higher per-model monthly caps. The Go marketing page does not print a launch date; Go Plus was added to the former docs on September 28, 2026. Each model's 5-hour limit is 20% of its monthly cap and its weekly limit is 50%. Capacity uses the selected working model's published monthly cap: GLM-5.3-Flash is $180, DeepSeek V4.1 Flash is $200, GLM-5.3 is $400, MiniMax M3.1 Flash is $80, and Kimi K3, Qwen3.8-Max, DeepSeek V4 Pro, Grok 4.7, GPT-6 Luna, GPT-5.6 Luna, Claude Haiku 5.5, and Step 5 are $60. Grok 4.6 is no longer on the Go Plus model list. The $180 on quotaDetail is GLM-5.3-Flash's cap. Caps re-read from https://opencode.ai/inference/go/v1/models on 2026-12-07. Gemini 4 Argon is the paid model; the current Go API prints standard $4 input / $0.20 cached / $20 output per 1M tokens with no dated discount attached, and its monthly cap is now $60. MiniMax M3.1 Flash is the paid model at $80; the earlier free promo row is not mapped onto this model. Kimi K3.1 Pro is $120. Step 5's table shows the standard $60. MiniMax M3 has a $180 monthly cap across both context bands. Qwen4-Max has a $60 monthly cap (https://opencode.ai/inference/go/v1/models). The November 22 GLM-5.3 promotion has ended; the current model API publishes $400 as this tier's monthly GLM-5.3 cap with no dated promotion attached. This is shared model-weighted usage, not a separate pool per model. Kimi K2.7 Code is no longer in the current Go API roster, so it is excluded from this plan and its per-model allowance map. The Go API lists Step 5 in place of Step 5 Preview. GLM-5.4 has a $60 monthly cap. MiniMax M4 has a $60 monthly cap.",
       "quota": "Per-model monthly caps; 5-hour is 20% and weekly is 50% of the selected model's cap",
       "evidence": "Official quota",
       "confidence": "High",
       "apiIncluded": "Yes",
       "cacheRatio": 0.2,
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-07",
       "includedApiValue": 180,
       "modelIds": [
         "grok-4-7",
@@ -845,7 +847,8 @@
         "minimax-m3-1-flash",
         "minimax-m3",
         "qwen-4-max",
-        "glm-5-4"
+        "glm-5-4",
+        "minimax-m4"
       ],
       "access": [
         "coding-client",
@@ -856,7 +859,7 @@
         "amount": 180,
         "resetWindow": "monthly",
         "source": "https://opencode.ai/docs/console/go/",
-        "verifiedAt": "2026-12-03"
+        "verifiedAt": "2026-12-07"
       },
       "modelAllowances": {
         "grok-4-7": 60,
@@ -875,7 +878,8 @@
         "minimax-m3-1-flash": 80,
         "minimax-m3": 180,
         "qwen-4-max": 60,
-        "glm-5-4": 60
+        "glm-5-4": 60,
+        "minimax-m4": 60
       },
       "conditionalLimits": [
         {
@@ -899,12 +903,12 @@
       "kind": "Pay as you go",
       "monthly": null,
       "source": "https://opencode.ai/docs/zen/",
-      "note": "Pay-as-you-go proxy routing to multiple foundation models with unified billing. The current Console model list includes Claude Fable 5.2, Gemini 4 Carbon, and Muse Ember (https://opencode.ai/docs/console/models). The Console model list also includes Gemini 4 Hydrogen (https://opencode.ai/docs/console/models). The public Console model API lists GPT-6.2 Astra, GPT-6.2 Sol, and Gemini 4 Neon (https://opencode.ai/inference/v1/models). Grok Build 0.1 is excluded from the verified current roster after the upstream API retirement on November 19, 2026 (https://docs.x.ai/developers/release-notes). The public OpenCode model API still lists that ID, so downstream availability remains unconfirmed. Kimi K2.7 Code is no longer listed by Zen. Zen publishes its own rates, which can differ from the direct provider’s. For example, it still lists GPT-5.6 Sol at $4 input / $0.40 cached / $20 output per 1M tokens, or $8 / $0.80 / $30 above 272K input (https://opencode.ai/inference/v1/models). The API price book shows OpenAI’s direct rates.",
+      "note": "Pay-as-you-go proxy routing to multiple foundation models with unified billing. The current Console model list includes Claude Fable 5.2, Gemini 4 Carbon, and Muse Ember (https://opencode.ai/docs/console/models). The Console model list also includes Gemini 4 Hydrogen (https://opencode.ai/docs/console/models). The public Console model API lists GPT-6.2 Astra, GPT-6.2 Sol, and Gemini 4 Neon (https://opencode.ai/inference/v1/models). Grok Build 0.1 is excluded from the verified current roster after the upstream API retirement on November 19, 2026 (https://docs.x.ai/developers/release-notes). The public OpenCode model API still lists that ID, so downstream availability remains unconfirmed. Kimi K2.7 Code is no longer listed by Zen. Zen publishes its own rates, which can differ from the direct provider’s. For example, it still lists GPT-5.6 Sol at $4 input / $0.40 cached / $20 output per 1M tokens, or $8 / $0.80 / $30 above 272K input (https://opencode.ai/inference/v1/models). The API price book shows OpenAI’s direct rates. The current Console list includes MiniMax M3 and Kimi K3.1 Pro. OpenCode deprecated Gemini 3.1 Pro on November 17, 2026, and its current roster omits it. Google still lists the direct Gemini 3.1 Pro Preview API (https://opencode.ai/docs/console/models/, https://aistudio.google.com/docs/deprecations).",
       "quota": "Direct token pass-through with no monthly fee",
       "evidence": "Price break-even",
       "confidence": "Low",
       "apiIncluded": "Yes",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-07",
       "modelIds": [
         "gpt-6-astra",
         "gpt-6-1-sol",
@@ -922,7 +926,6 @@
         "claude-haiku-5-5",
         "gemini-3-8-flash",
         "gemini-4-argon",
-        "gemini-3-1-pro",
         "grok-4-7",
         "grok-4-6",
         "grok-4-5",
@@ -941,7 +944,9 @@
         "gemini-4-hydrogen",
         "gpt-6-2-astra",
         "gpt-6-2-sol",
-        "gemini-4-neon"
+        "gemini-4-neon",
+        "minimax-m3",
+        "kimi-k3-1-pro"
       ],
       "access": [
         "api"
@@ -1486,13 +1491,14 @@
       "monthly": 22,
       "source": "https://platform.minimax.io/docs/m-plan/monthly-offer",
       "note": "Regular monthly price is $22. The offer page dates a 50% first-month discount through October 14; that introductory price is not stored. Annual billing is 10 months for 12 and is not the monthly headline. Every M Plan tier includes MiniMax-M3.1-Flash for text. Go does not include the H3 video model (https://platform.minimax.io/docs/m-plan/intro). Usage is the Go baseline, with a 5-hour window and a weekly window, and no numeric token allowance is published (https://platform.minimax.io/docs/m-plan/faq, https://platform.minimax.io/docs/m-plan/usage-rules). The Subscription Key draws included usage in MiniMax Code and in other tools, and API endpoints priced pay-as-you-go deduct from that included usage. A separate pay-as-you-go API key bills the account balance. Token Plan is closed to new purchases; Plus can move to Go, Explore, or Build, and the notice does not publish Token Plan dollar prices (https://platform.minimax.io/docs/m-plan/token-plan-notice).",
-      "quota": "Baseline M Plan usage; 5-hour and weekly windows; no numeric allowance published",
+      "quota": "Baseline M Plan usage; weekly only for M4, five-hour and weekly for M3.1 Flash; no numeric allowance published",
       "evidence": "Official relative limit",
       "confidence": "Medium",
       "apiIncluded": "Yes",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-07",
       "modelIds": [
-        "minimax-m3-1-flash"
+        "minimax-m3-1-flash",
+        "minimax-m4"
       ],
       "access": [
         "coding-client",
@@ -1500,9 +1506,9 @@
       ],
       "quotaDetail": {
         "kind": "relative-limit",
-        "description": "Baseline M Plan usage; 5-hour and weekly windows; no numeric allowance published",
+        "description": "Baseline M Plan usage; weekly only for M4, five-hour and weekly for M3.1 Flash; no numeric allowance published",
         "source": "https://platform.minimax.io/docs/m-plan/intro",
-        "verifiedAt": "2026-11-23"
+        "verifiedAt": "2026-12-07"
       }
     },
     {
@@ -1512,14 +1518,15 @@
       "kind": "Subscription",
       "monthly": 55,
       "source": "https://platform.minimax.io/docs/m-plan/monthly-offer",
-      "note": "Regular monthly price is $55, published as 3× Go usage. The offer page dates a 50% first-month discount through October 14; that introductory price is not stored. Annual billing is 10 months for 12 and is not the monthly headline. Text access is MiniMax-M3.1-Flash. Explore also includes the H3 video model, which is not a catalog text row (https://platform.minimax.io/docs/m-plan/intro). A 5-hour window and a weekly window apply to non-video use; video is weekly only. No numeric token allowance is published (https://platform.minimax.io/docs/m-plan/faq, https://platform.minimax.io/docs/m-plan/usage-rules). The Subscription Key draws included usage in MiniMax Code and in other tools. A separate pay-as-you-go API key bills the account balance. Token Plan Max can move to Explore or Build; Token Plan is closed to new purchases and the notice does not publish its dollar prices (https://platform.minimax.io/docs/m-plan/token-plan-notice).",
-      "quota": "3× Go usage; 5-hour and weekly windows; no numeric Go allowance published",
+      "note": "Regular monthly price is $55, published as 3× Go usage. The offer page dates a 50% first-month discount through October 14; that introductory price is not stored. Annual billing is 10 months for 12 and is not the monthly headline. Text access includes MiniMax M4 and MiniMax M3.1 Flash. Explore also includes the H3 video model, which is not a catalog text row (https://platform.minimax.io/docs/m-plan/intro). M4, image, and video usage draw only from the shared weekly quota. M3.1 Flash and other models also count against the five-hour window (https://platform.minimax.io/docs/m-plan/usage-rules). No numeric token allowance is published (https://platform.minimax.io/docs/m-plan/faq, https://platform.minimax.io/docs/m-plan/usage-rules). The Subscription Key draws included usage in MiniMax Code and in other tools. A separate pay-as-you-go API key bills the account balance. Token Plan Max can move to Explore or Build; Token Plan is closed to new purchases and the notice does not publish its dollar prices (https://platform.minimax.io/docs/m-plan/token-plan-notice).",
+      "quota": "3× Go usage; weekly only for M4, five-hour and weekly for M3.1 Flash; no numeric Go allowance published",
       "evidence": "Official relative limit",
       "confidence": "Medium",
       "apiIncluded": "Yes",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-07",
       "modelIds": [
-        "minimax-m3-1-flash"
+        "minimax-m3-1-flash",
+        "minimax-m4"
       ],
       "access": [
         "coding-client",
@@ -1527,9 +1534,9 @@
       ],
       "quotaDetail": {
         "kind": "relative-limit",
-        "description": "3× Go usage; 5-hour and weekly windows; no numeric Go allowance published",
+        "description": "3× Go usage; weekly only for M4, five-hour and weekly for M3.1 Flash; no numeric Go allowance published",
         "source": "https://platform.minimax.io/docs/m-plan/intro",
-        "verifiedAt": "2026-11-23"
+        "verifiedAt": "2026-12-07"
       }
     },
     {
@@ -1539,14 +1546,15 @@
       "kind": "Subscription",
       "monthly": 132,
       "source": "https://platform.minimax.io/docs/m-plan/monthly-offer",
-      "note": "Regular monthly price is $132, published as 7.5× Go usage. The offer page dates a 50% first-month discount through October 14; that introductory price is not stored. Annual billing is 10 months for 12 and is not the monthly headline. Text access is MiniMax-M3.1-Flash. Build also includes the H3 video model, which is not a catalog text row (https://platform.minimax.io/docs/m-plan/intro). A 5-hour window and a weekly window apply to non-video use; video is weekly only. No numeric token allowance is published (https://platform.minimax.io/docs/m-plan/faq, https://platform.minimax.io/docs/m-plan/usage-rules). The Subscription Key draws included usage in MiniMax Code and in other tools. A separate pay-as-you-go API key bills the account balance. Token Plan Ultra can move to Build; Token Plan is closed to new purchases and the notice does not publish its dollar prices (https://platform.minimax.io/docs/m-plan/token-plan-notice).",
-      "quota": "7.5× Go usage; 5-hour and weekly windows; no numeric Go allowance published",
+      "note": "Regular monthly price is $132, published as 7.5× Go usage. The offer page dates a 50% first-month discount through October 14; that introductory price is not stored. Annual billing is 10 months for 12 and is not the monthly headline. Text access includes MiniMax M4 and MiniMax M3.1 Flash. Build also includes the H3 video model, which is not a catalog text row (https://platform.minimax.io/docs/m-plan/intro). M4, image, and video usage draw only from the shared weekly quota. M3.1 Flash and other models also count against the five-hour window (https://platform.minimax.io/docs/m-plan/usage-rules). No numeric token allowance is published (https://platform.minimax.io/docs/m-plan/faq, https://platform.minimax.io/docs/m-plan/usage-rules). The Subscription Key draws included usage in MiniMax Code and in other tools. A separate pay-as-you-go API key bills the account balance. Token Plan Ultra can move to Build; Token Plan is closed to new purchases and the notice does not publish its dollar prices (https://platform.minimax.io/docs/m-plan/token-plan-notice).",
+      "quota": "7.5× Go usage; weekly only for M4, five-hour and weekly for M3.1 Flash; no numeric Go allowance published",
       "evidence": "Official relative limit",
       "confidence": "Medium",
       "apiIncluded": "Yes",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-07",
       "modelIds": [
-        "minimax-m3-1-flash"
+        "minimax-m3-1-flash",
+        "minimax-m4"
       ],
       "access": [
         "coding-client",
@@ -1554,9 +1562,9 @@
       ],
       "quotaDetail": {
         "kind": "relative-limit",
-        "description": "7.5× Go usage; 5-hour and weekly windows; no numeric Go allowance published",
+        "description": "7.5× Go usage; weekly only for M4, five-hour and weekly for M3.1 Flash; no numeric Go allowance published",
         "source": "https://platform.minimax.io/docs/m-plan/intro",
-        "verifiedAt": "2026-11-23"
+        "verifiedAt": "2026-12-07"
       }
     },
     {
@@ -1619,6 +1627,34 @@
         "description": "20,000M Credits per month; published dollar equivalence is approximate and per-model token deduction is unverified",
         "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
         "verifiedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "minimax-m-plan-scale",
+      "provider": "MiniMax",
+      "name": "M Plan Scale",
+      "kind": "Subscription",
+      "monthly": 200,
+      "source": "https://www.minimax.io/m-plan",
+      "note": "MiniMax lists Scale at $200 per month or $2,000 billed annually. The plan includes MiniMax M4 and M3.1 Flash, with 11.5× Go usage, shared weekly across models and tools. Scale has no five-hour window. The absolute token allowance is unpublished. The M Plan key draws from that allowance in MiniMax Code and supported tools. A separate pay-as-you-go key bills the API balance. H3 image and video and speech also share the allowance (https://platform.minimax.io/docs/m-plan/intro, https://platform.minimax.io/docs/m-plan/usage-rules).",
+      "quota": "11.5× Go usage, shared weekly window, no numeric allowance published",
+      "evidence": "Official relative limit",
+      "confidence": "Medium",
+      "apiIncluded": "Yes",
+      "verifiedAt": "2026-12-07",
+      "modelIds": [
+        "minimax-m3-1-flash",
+        "minimax-m4"
+      ],
+      "access": [
+        "coding-client",
+        "api"
+      ],
+      "quotaDetail": {
+        "kind": "relative-limit",
+        "description": "11.5× Go usage, shared weekly window, no numeric allowance published",
+        "source": "https://platform.minimax.io/docs/m-plan/intro",
+        "verifiedAt": "2026-12-07"
       }
     }
   ]
